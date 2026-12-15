@@ -14,6 +14,10 @@ import Contact from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
 import LoginPage from "@/pages/LoginPage";
 import Dashboard from "@/pages/Dashboard";
+import {
+  PrivacyPolicyPage,
+  CancellationRefundPage,
+} from "./pages/PolicyPages.jsx";
 import PrivateRoute from "@/utils/PrivateRoute";
 import { trackPageView } from "@/utils/analytics";
 
@@ -26,6 +30,12 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
       <Route path="/login" component={LoginPage} />
+      <Route path="/privacy-policy" component={PrivacyPolicyPage} />
+<Route
+  path="/cancellation-refund-policy"
+  component={CancellationRefundPage}
+/>
+
       <Route path="/dashboard">
         <PrivateRoute>
           <Dashboard />

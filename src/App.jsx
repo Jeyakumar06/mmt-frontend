@@ -1,4 +1,5 @@
 import { Switch, Route, useLocation } from "wouter";
+import { useEffect } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -18,6 +19,7 @@ import {
   CancellationRefundPage,
 } from "./pages/PolicyPages.jsx";
 import PrivateRoute from "@/utils/PrivateRoute";
+import { trackPageView } from "@/utils/analytics";
 
 function Router() {
   return (
@@ -49,6 +51,10 @@ function Router() {
 
 function App() {
   const [location] = useLocation();
+
+  useEffect(() => {
+trackPageView(location);
+}, [location]);
 
   
   const hideLayout =

@@ -31,6 +31,8 @@ export function Footer() {
               <li><Link href="/about" className="text-gray-300 hover:text-accent transition-colors cursor-pointer flex items-center gap-2"><span className="text-accent">›</span> About Us</Link></li>
               <li><Link href="/contact" className="text-gray-300 hover:text-accent transition-colors cursor-pointer flex items-center gap-2"><span className="text-accent">›</span> Contact</Link></li>
               <li><Link href="/villas" className="text-gray-300 hover:text-accent transition-colors cursor-pointer flex items-center gap-2"><span className="text-accent">›</span> Private Pools</Link></li>
+               <li><Link href="/privacy-policy" className="text-gray-300 hover:text-accent transition-colors cursor-pointer flex items-center gap-2"><span className="text-accent">›</span> Privacy Policy</Link></li>
+                <li><Link href="/cancellation-refund-policy" className="text-gray-300 hover:text-accent transition-colors cursor-pointer flex items-center gap-2"><span className="text-accent">›</span> Cancellation & Refund Policy</Link></li>
             </ul>
           </div>
 
